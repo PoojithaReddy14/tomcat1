@@ -8,11 +8,8 @@
 	<h1 style="color: green; font-size: 40px;" align="center">WELCOME TO NUTRI SOLUTIONS </h1>
 	<h1 style="color: grey; font-size: 40px;" align="center">WE ARE DONE WITH CI/CD PIPELINES </h1>
     <h1 style="color: grey; font-size: 40px;" align="center">WE ARE USING NEW JENKINS AND TOMCAT</h1>
-<<<<<<< HEAD
+
     <h1 style="color: Red; font-size: 40px;" align="center">MY DAD IS MY Hero</h1>
-=======
-    
->>>>>>> f5931e7e1717b052fdac093cc5211671374bec44
 
 	
 	
